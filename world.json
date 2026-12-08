@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T13:22:16.806Z",
+  "generatedAt": "2026-12-08T14:10:05.112Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "晚间",
+    "timeOfDay": "深夜",
     "presence": "home",
     "moodTone": "soft",
     "plans": [
@@ -24,6 +24,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-08T14:09:35.964Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-08T12:29:01.547Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -99,10 +103,6 @@
     {
       "at": "2026-12-07T00:01:51.679Z",
       "text": "早上的小事，先留在本机日记里。"
-    },
-    {
-      "at": "2026-12-06T13:48:33.454Z",
-      "text": "傍晚的小事，收进本机日记里。"
     }
   ],
   "travel": [
@@ -251,24 +251,29 @@
   ],
   "tasks": [
     {
-      "title": "# 任务：CAH 今日未提交改动验收与提交清单（不提交） ## 目标 [本机路径]",
-      "status": "pending",
-      "updatedAt": "2026-12-08T12:32:37.172Z"
+      "title": "mz-3d-print 校验器与基线收口",
+      "status": "developing",
+      "updatedAt": "2026-12-08T13:38:27.454Z"
     },
     {
-      "title": "# 任务：mz-3d-print 校验器与打印基线收口（验收 + 最小补齐，不提交） ## ...",
-      "status": "pending",
-      "updatedAt": "2026-12-08T12:32:30.358Z"
+      "title": "像素小屋发布链路加固与验收",
+      "status": "developing",
+      "updatedAt": "2026-12-08T13:38:22.556Z"
+    },
+    {
+      "title": "CAH 未提交改动验收与提交清单",
+      "status": "developing",
+      "updatedAt": "2026-12-08T13:34:29.026Z"
     },
     {
       "title": "# 任务：dark-isle 复活或归档决策（只读调研 + 决策文档） ## 目标 对 /U...",
-      "status": "pending",
-      "updatedAt": "2026-12-08T12:32:23.355Z"
+      "status": "stopped",
+      "updatedAt": "2026-12-08T13:31:09.535Z"
     },
     {
       "title": "# 任务：badminton-web 包体与移动端帧率体检（只读体检 + 报告） ## 目标...",
-      "status": "pending",
-      "updatedAt": "2026-12-08T12:31:05.806Z"
+      "status": "stopped",
+      "updatedAt": "2026-12-08T13:31:07.773Z"
     },
     {
       "title": "像素小屋多场景世界扩展与角色资产重置",
@@ -289,11 +294,6 @@
       "title": "工作流模板加入 E2E 与 UI 验收节点",
       "status": "completed",
       "updatedAt": "2026-12-08T11:15:02.492Z"
-    },
-    {
-      "title": "像素小屋发布链路加固与验收",
-      "status": "developing",
-      "updatedAt": "2026-12-08T10:40:38.713Z"
     },
     {
       "title": "扩展技能库 skills/extra：元数据定时同步 + 按需取 SKILL.md",
