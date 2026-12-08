@@ -6,4 +6,4 @@
 - 线上站点：<https://mizy.github.io/cah-pixel-cottage/>
 - 本仓库由 `deploy.yml` 自动覆盖 `main`，**请勿直接修改**任何产物文件。
 - 当前发布树（HEAD）只包含 `index.html`、`404.html`、`favicon.svg`、`assets/`、`sw.js`、`world.json`、构建产物提供的 `world/scenes.json`（如有）、本 README 与 Pages workflow；不包含源码、脚本、依赖、`.env`、source map 或本机路径。
-- `world.json` 的日记正文与 state 自由文本（位置/场景/心情/穿搭/计划）在当前发布树（HEAD）已脱敏（模式 A），只保留时间、结构字段与通用占位，不包含本地原文。公共仓历史已在主人授权后于 2026-12-08 重建为单一脱敏提交；`git rev-list --all` 对本地日记/state 原文全量扫描命中 0。
+- `world.json` 的日记正文与 state 自由文本（位置/场景/心情/穿搭/计划）在当前发布树（HEAD）已脱敏（模式 A），只保留时间、结构字段与通用占位，不包含本地原文。公共仓历史已在主人授权后于 2026-12-08 重建为仅含脱敏产物的历史；`git rev-list --all` 对全部可达提交的日记/state 原文全量扫描命中 0。
