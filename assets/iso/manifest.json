@@ -1,0 +1,444 @@
+{
+  "sprites": {
+    "bed": {
+      "file": "bed.png",
+      "w": 76,
+      "h": 68,
+      "note": "AI generated room set, 16-colour shared palette v3"
+    },
+    "chair-oga": {
+      "file": "chair-oga.png",
+      "w": 34,
+      "h": 54,
+      "note": "CC0 high-back wooden chair"
+    },
+    "shelf": {
+      "file": "shelf.png",
+      "w": 50,
+      "h": 52,
+      "note": "AI generated room set, 16-colour shared palette v3"
+    },
+    "side-table": {
+      "file": "side-table.png",
+      "w": 36,
+      "h": 33,
+      "note": "AI generated room set, 16-colour shared palette v3"
+    },
+    "dresser": {
+      "file": "dresser.png",
+      "w": 50,
+      "h": 53,
+      "note": "AI generated room set, 16-colour shared palette v3"
+    },
+    "plant-oga": {
+      "file": "plant-oga.png",
+      "w": 55,
+      "h": 37,
+      "note": "CC0 potted plant"
+    },
+    "rug-oga": {
+      "file": "rug-oga.png",
+      "w": 144,
+      "h": 74,
+      "note": "CC0 woven rug"
+    },
+    "rug-small-oga": {
+      "file": "rug-small-oga.png",
+      "w": 102,
+      "h": 53,
+      "note": "CC0 woven rug, small"
+    },
+    "guitar": {
+      "file": "guitar.png",
+      "w": 25,
+      "h": 62,
+      "note": "AI generated v3, 16-colour shared palette"
+    },
+    "desk": {
+      "file": "desk.png",
+      "w": 60,
+      "h": 62,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "kitchen": {
+      "file": "kitchen.png",
+      "w": 53,
+      "h": 66,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "lamp": {
+      "file": "lamp.png",
+      "w": 20,
+      "h": 36,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "cat": {
+      "file": "cat.png",
+      "w": 21,
+      "h": 26,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "plant": {
+      "file": "plant.png",
+      "w": 25,
+      "h": 38,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "rug": {
+      "file": "rug.png",
+      "w": 132,
+      "h": 70,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "board": {
+      "file": "board.png",
+      "w": 37,
+      "h": 54,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "chair": {
+      "file": "chair.png",
+      "w": 29,
+      "h": 50,
+      "note": "AI generated, 16-colour shared palette v3"
+    },
+    "stool": {
+      "file": "stool.png",
+      "w": 48,
+      "h": 52,
+      "note": "AI generated room set, 16-colour shared palette v3"
+    },
+    "wall-art": {
+      "file": "wall-art.png",
+      "w": 34,
+      "h": 36,
+      "note": "AI generated room set, 16-colour shared palette v3"
+    },
+    "nightstand": {
+      "file": "nightstand.png",
+      "w": 51,
+      "h": 51,
+      "note": "generated nightstand"
+    }
+  },
+  "character": {
+    "front-idle0": {
+      "file": "char-front-idle0.png",
+      "w": 21,
+      "h": 49,
+      "note": "character 8-way front"
+    },
+    "front-idle1": {
+      "file": "char-front-idle1.png",
+      "w": 21,
+      "h": 48,
+      "note": "character 8-way front"
+    },
+    "front-walk0": {
+      "file": "char-front-walk0.png",
+      "w": 21,
+      "h": 50,
+      "note": "character 8-way front"
+    },
+    "front-walk1": {
+      "file": "char-front-walk1.png",
+      "w": 21,
+      "h": 49,
+      "note": "character 8-way front"
+    },
+    "front-walk2": {
+      "file": "char-front-walk2.png",
+      "w": 21,
+      "h": 50,
+      "note": "character 8-way front"
+    },
+    "front-walk3": {
+      "file": "char-front-walk3.png",
+      "w": 21,
+      "h": 49,
+      "note": "character 8-way front"
+    },
+    "front-right-idle0": {
+      "file": "char-front-right-idle0.png",
+      "w": 20,
+      "h": 49,
+      "note": "character 8-way front-right"
+    },
+    "front-right-idle1": {
+      "file": "char-front-right-idle1.png",
+      "w": 20,
+      "h": 48,
+      "note": "character 8-way front-right"
+    },
+    "front-right-walk0": {
+      "file": "char-front-right-walk0.png",
+      "w": 20,
+      "h": 50,
+      "note": "character 8-way front-right"
+    },
+    "front-right-walk1": {
+      "file": "char-front-right-walk1.png",
+      "w": 20,
+      "h": 49,
+      "note": "character 8-way front-right"
+    },
+    "front-right-walk2": {
+      "file": "char-front-right-walk2.png",
+      "w": 20,
+      "h": 50,
+      "note": "character 8-way front-right"
+    },
+    "front-right-walk3": {
+      "file": "char-front-right-walk3.png",
+      "w": 20,
+      "h": 49,
+      "note": "character 8-way front-right"
+    },
+    "right-idle0": {
+      "file": "char-right-idle0.png",
+      "w": 19,
+      "h": 49,
+      "note": "character 8-way right"
+    },
+    "right-idle1": {
+      "file": "char-right-idle1.png",
+      "w": 19,
+      "h": 48,
+      "note": "character 8-way right"
+    },
+    "right-walk0": {
+      "file": "char-right-walk0.png",
+      "w": 19,
+      "h": 50,
+      "note": "character 8-way right"
+    },
+    "right-walk1": {
+      "file": "char-right-walk1.png",
+      "w": 19,
+      "h": 49,
+      "note": "character 8-way right"
+    },
+    "right-walk2": {
+      "file": "char-right-walk2.png",
+      "w": 19,
+      "h": 50,
+      "note": "character 8-way right"
+    },
+    "right-walk3": {
+      "file": "char-right-walk3.png",
+      "w": 19,
+      "h": 49,
+      "note": "character 8-way right"
+    },
+    "back-right-idle0": {
+      "file": "char-back-right-idle0.png",
+      "w": 20,
+      "h": 49,
+      "note": "character 8-way back-right"
+    },
+    "back-right-idle1": {
+      "file": "char-back-right-idle1.png",
+      "w": 20,
+      "h": 48,
+      "note": "character 8-way back-right"
+    },
+    "back-right-walk0": {
+      "file": "char-back-right-walk0.png",
+      "w": 20,
+      "h": 50,
+      "note": "character 8-way back-right"
+    },
+    "back-right-walk1": {
+      "file": "char-back-right-walk1.png",
+      "w": 20,
+      "h": 49,
+      "note": "character 8-way back-right"
+    },
+    "back-right-walk2": {
+      "file": "char-back-right-walk2.png",
+      "w": 20,
+      "h": 50,
+      "note": "character 8-way back-right"
+    },
+    "back-right-walk3": {
+      "file": "char-back-right-walk3.png",
+      "w": 20,
+      "h": 49,
+      "note": "character 8-way back-right"
+    },
+    "back-idle0": {
+      "file": "char-back-idle0.png",
+      "w": 21,
+      "h": 49,
+      "note": "character 8-way back"
+    },
+    "back-idle1": {
+      "file": "char-back-idle1.png",
+      "w": 21,
+      "h": 48,
+      "note": "character 8-way back"
+    },
+    "back-walk0": {
+      "file": "char-back-walk0.png",
+      "w": 21,
+      "h": 50,
+      "note": "character 8-way back"
+    },
+    "back-walk1": {
+      "file": "char-back-walk1.png",
+      "w": 21,
+      "h": 49,
+      "note": "character 8-way back"
+    },
+    "back-walk2": {
+      "file": "char-back-walk2.png",
+      "w": 21,
+      "h": 50,
+      "note": "character 8-way back"
+    },
+    "back-walk3": {
+      "file": "char-back-walk3.png",
+      "w": 21,
+      "h": 49,
+      "note": "character 8-way back"
+    },
+    "back-left-idle0": {
+      "file": "char-back-left-idle0.png",
+      "w": 22,
+      "h": 49,
+      "note": "character 8-way back-left"
+    },
+    "back-left-idle1": {
+      "file": "char-back-left-idle1.png",
+      "w": 22,
+      "h": 48,
+      "note": "character 8-way back-left"
+    },
+    "back-left-walk0": {
+      "file": "char-back-left-walk0.png",
+      "w": 22,
+      "h": 50,
+      "note": "character 8-way back-left"
+    },
+    "back-left-walk1": {
+      "file": "char-back-left-walk1.png",
+      "w": 22,
+      "h": 49,
+      "note": "character 8-way back-left"
+    },
+    "back-left-walk2": {
+      "file": "char-back-left-walk2.png",
+      "w": 22,
+      "h": 50,
+      "note": "character 8-way back-left"
+    },
+    "back-left-walk3": {
+      "file": "char-back-left-walk3.png",
+      "w": 22,
+      "h": 49,
+      "note": "character 8-way back-left"
+    },
+    "left-idle0": {
+      "file": "char-left-idle0.png",
+      "w": 18,
+      "h": 49,
+      "note": "character 8-way left"
+    },
+    "left-idle1": {
+      "file": "char-left-idle1.png",
+      "w": 18,
+      "h": 48,
+      "note": "character 8-way left"
+    },
+    "left-walk0": {
+      "file": "char-left-walk0.png",
+      "w": 18,
+      "h": 50,
+      "note": "character 8-way left"
+    },
+    "left-walk1": {
+      "file": "char-left-walk1.png",
+      "w": 18,
+      "h": 49,
+      "note": "character 8-way left"
+    },
+    "left-walk2": {
+      "file": "char-left-walk2.png",
+      "w": 18,
+      "h": 50,
+      "note": "character 8-way left"
+    },
+    "left-walk3": {
+      "file": "char-left-walk3.png",
+      "w": 18,
+      "h": 49,
+      "note": "character 8-way left"
+    },
+    "front-left-idle0": {
+      "file": "char-front-left-idle0.png",
+      "w": 22,
+      "h": 49,
+      "note": "character 8-way front-left"
+    },
+    "front-left-idle1": {
+      "file": "char-front-left-idle1.png",
+      "w": 22,
+      "h": 48,
+      "note": "character 8-way front-left"
+    },
+    "front-left-walk0": {
+      "file": "char-front-left-walk0.png",
+      "w": 22,
+      "h": 50,
+      "note": "character 8-way front-left"
+    },
+    "front-left-walk1": {
+      "file": "char-front-left-walk1.png",
+      "w": 22,
+      "h": 49,
+      "note": "character 8-way front-left"
+    },
+    "front-left-walk2": {
+      "file": "char-front-left-walk2.png",
+      "w": 22,
+      "h": 50,
+      "note": "character 8-way front-left"
+    },
+    "front-left-walk3": {
+      "file": "char-front-left-walk3.png",
+      "w": 22,
+      "h": 49,
+      "note": "character 8-way front-left"
+    },
+    "sketch": {
+      "file": "char-sketch.png",
+      "w": 23,
+      "h": 50,
+      "note": "character sitting + sketching"
+    },
+    "guitar": {
+      "file": "char-guitar.png",
+      "w": 32,
+      "h": 50,
+      "note": "character playing guitar"
+    },
+    "cook": {
+      "file": "char-cook.png",
+      "w": 36,
+      "h": 47,
+      "note": "character cooking"
+    },
+    "game": {
+      "file": "char-game.png",
+      "w": 25,
+      "h": 50,
+      "note": "character playing a handheld game"
+    },
+    "sleep": {
+      "file": "char-sleep.png",
+      "w": 58,
+      "h": 27,
+      "note": "character asleep"
+    }
+  }
+}
