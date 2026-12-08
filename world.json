@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T14:10:05.112Z",
+  "generatedAt": "2026-12-08T14:44:18.856Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -8,7 +8,7 @@
     "currentLocation": "小屋附近",
     "currentScene": "窗台的灯亮着，小屋安安静静地陪着她。",
     "mood": "安安静静",
-    "energy": "medium",
+    "energy": "high",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
     "timeOfDay": "深夜",
@@ -252,18 +252,33 @@
   "tasks": [
     {
       "title": "mz-3d-print 校验器与基线收口",
+      "status": "completed",
+      "updatedAt": "2026-12-08T14:35:38.856Z"
+    },
+    {
+      "title": "实现工作流交付证据门与夜间审计",
       "status": "developing",
-      "updatedAt": "2026-12-08T13:38:27.454Z"
+      "updatedAt": "2026-12-08T14:17:28.461Z"
+    },
+    {
+      "title": "像素小屋：户外世界扩展 + 像素角色资产重置",
+      "status": "pending",
+      "updatedAt": "2026-12-08T14:12:06.027Z"
+    },
+    {
+      "title": "# 任务：人设美术资源自动生成包（Character Asset Pack） ## 目标 做...",
+      "status": "stopped",
+      "updatedAt": "2026-12-08T14:11:57.567Z"
+    },
+    {
+      "title": "CAH 未提交改动验收与提交清单",
+      "status": "completed",
+      "updatedAt": "2026-12-08T14:11:06.732Z"
     },
     {
       "title": "像素小屋发布链路加固与验收",
       "status": "developing",
       "updatedAt": "2026-12-08T13:38:22.556Z"
-    },
-    {
-      "title": "CAH 未提交改动验收与提交清单",
-      "status": "developing",
-      "updatedAt": "2026-12-08T13:34:29.026Z"
     },
     {
       "title": "# 任务：dark-isle 复活或归档决策（只读调研 + 决策文档） ## 目标 对 /U...",
@@ -284,21 +299,6 @@
       "title": "内置精选 ROM 验收上线",
       "status": "completed",
       "updatedAt": "2026-12-08T12:20:18.714Z"
-    },
-    {
-      "title": "扩展技能库元数据定时同步与按需拉取",
-      "status": "completed",
-      "updatedAt": "2026-12-08T12:16:03.824Z"
-    },
-    {
-      "title": "工作流模板加入 E2E 与 UI 验收节点",
-      "status": "completed",
-      "updatedAt": "2026-12-08T11:15:02.492Z"
-    },
-    {
-      "title": "扩展技能库 skills/extra：元数据定时同步 + 按需取 SKILL.md",
-      "status": "stopped",
-      "updatedAt": "2026-12-08T10:27:16.966Z"
     }
   ]
 }
