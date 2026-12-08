@@ -1,5 +1,5 @@
 /* CAH Pixel Cottage shell cache — no backend, no third-party runtime calls. */
-const VERSION = 'cottage-v5-1';
+const VERSION = 'cottage-v5-2';
 const CORE = [
   './',
   './index.html',
@@ -25,7 +25,9 @@ const CORE = [
   './assets/iso/wall-art.png',
   './assets/iso/char-sketch.png',
   './assets/iso/char-guitar.png',
+  './assets/iso/char-guitar-1.png',
   './assets/iso/char-cook.png',
+  './assets/iso/char-cook-1.png',
   './assets/iso/char-game.png',
   './assets/iso/char-sleep.png',
 ];

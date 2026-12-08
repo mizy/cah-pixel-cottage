@@ -122,323 +122,1177 @@
     }
   },
   "character": {
-    "front-idle0": {
-      "file": "char-front-idle0.png",
-      "w": 21,
-      "h": 49,
-      "note": "character 8-way front"
+    "paletteVersion": "cottage-24",
+    "palette": [
+      "#2b1e1b",
+      "#462e26",
+      "#70462d",
+      "#a56c40",
+      "#c9915c",
+      "#f3e4cb",
+      "#c6b08e",
+      "#91999e",
+      "#5c6368",
+      "#ffd17a",
+      "#cd914a",
+      "#b05a5e",
+      "#d38882",
+      "#5b9160",
+      "#366243",
+      "#747e84",
+      "#f0c6a4",
+      "#d6a480",
+      "#3b2930",
+      "#5b3b40",
+      "#8aa9c9",
+      "#6c8bac",
+      "#b8cbde",
+      "#f4efe4"
+    ],
+    "frame": {
+      "w": 56,
+      "h": 64,
+      "anchor": {
+        "x": 28,
+        "y": 60
+      }
     },
-    "front-idle1": {
-      "file": "char-front-idle1.png",
-      "w": 21,
-      "h": 48,
-      "note": "character 8-way front"
+    "anchor": "bottom-center",
+    "directions": [
+      "front",
+      "front-right",
+      "right",
+      "back-right",
+      "back",
+      "back-left",
+      "left",
+      "front-left"
+    ],
+    "framesPerDirection": {
+      "idle": 2,
+      "walk": 4
     },
-    "front-walk0": {
-      "file": "char-front-walk0.png",
-      "w": 21,
-      "h": 50,
-      "note": "character 8-way front"
+    "actions": {
+      "sketch": [
+        "char-sketch"
+      ],
+      "guitar": [
+        "char-guitar",
+        "char-guitar-1"
+      ],
+      "cook": [
+        "char-cook",
+        "char-cook-1"
+      ],
+      "game": [
+        "char-game"
+      ],
+      "sleep": [
+        "char-sleep"
+      ]
     },
-    "front-walk1": {
-      "file": "char-front-walk1.png",
-      "w": 21,
-      "h": 49,
-      "note": "character 8-way front"
+    "slots": {
+      "hair": [
+        "#3b2930",
+        "#5b3b40"
+      ],
+      "dress": [
+        "#8aa9c9",
+        "#6c8bac"
+      ],
+      "cardigan": [
+        "#b8cbde"
+      ],
+      "slippers": [
+        "#c6b08e"
+      ],
+      "skin": [
+        "#f0c6a4",
+        "#d6a480"
+      ],
+      "accent": [
+        "#5b9160",
+        "#366243"
+      ]
     },
-    "front-walk2": {
-      "file": "char-front-walk2.png",
-      "w": 21,
-      "h": 50,
-      "note": "character 8-way front"
-    },
-    "front-walk3": {
-      "file": "char-front-walk3.png",
-      "w": 21,
-      "h": 49,
-      "note": "character 8-way front"
-    },
-    "front-right-idle0": {
-      "file": "char-front-right-idle0.png",
-      "w": 20,
-      "h": 49,
-      "note": "character 8-way front-right"
-    },
-    "front-right-idle1": {
-      "file": "char-front-right-idle1.png",
-      "w": 20,
-      "h": 48,
-      "note": "character 8-way front-right"
-    },
-    "front-right-walk0": {
-      "file": "char-front-right-walk0.png",
-      "w": 20,
-      "h": 50,
-      "note": "character 8-way front-right"
-    },
-    "front-right-walk1": {
-      "file": "char-front-right-walk1.png",
-      "w": 20,
-      "h": 49,
-      "note": "character 8-way front-right"
-    },
-    "front-right-walk2": {
-      "file": "char-front-right-walk2.png",
-      "w": 20,
-      "h": 50,
-      "note": "character 8-way front-right"
-    },
-    "front-right-walk3": {
-      "file": "char-front-right-walk3.png",
-      "w": 20,
-      "h": 49,
-      "note": "character 8-way front-right"
-    },
-    "right-idle0": {
-      "file": "char-right-idle0.png",
-      "w": 19,
-      "h": 49,
-      "note": "character 8-way right"
-    },
-    "right-idle1": {
-      "file": "char-right-idle1.png",
-      "w": 19,
-      "h": 48,
-      "note": "character 8-way right"
-    },
-    "right-walk0": {
-      "file": "char-right-walk0.png",
-      "w": 19,
-      "h": 50,
-      "note": "character 8-way right"
-    },
-    "right-walk1": {
-      "file": "char-right-walk1.png",
-      "w": 19,
-      "h": 49,
-      "note": "character 8-way right"
-    },
-    "right-walk2": {
-      "file": "char-right-walk2.png",
-      "w": 19,
-      "h": 50,
-      "note": "character 8-way right"
-    },
-    "right-walk3": {
-      "file": "char-right-walk3.png",
-      "w": 19,
-      "h": 49,
-      "note": "character 8-way right"
-    },
-    "back-right-idle0": {
-      "file": "char-back-right-idle0.png",
-      "w": 20,
-      "h": 49,
-      "note": "character 8-way back-right"
-    },
-    "back-right-idle1": {
-      "file": "char-back-right-idle1.png",
-      "w": 20,
-      "h": 48,
-      "note": "character 8-way back-right"
-    },
-    "back-right-walk0": {
-      "file": "char-back-right-walk0.png",
-      "w": 20,
-      "h": 50,
-      "note": "character 8-way back-right"
-    },
-    "back-right-walk1": {
-      "file": "char-back-right-walk1.png",
-      "w": 20,
-      "h": 49,
-      "note": "character 8-way back-right"
-    },
-    "back-right-walk2": {
-      "file": "char-back-right-walk2.png",
-      "w": 20,
-      "h": 50,
-      "note": "character 8-way back-right"
-    },
-    "back-right-walk3": {
-      "file": "char-back-right-walk3.png",
-      "w": 20,
-      "h": 49,
-      "note": "character 8-way back-right"
-    },
-    "back-idle0": {
-      "file": "char-back-idle0.png",
-      "w": 21,
-      "h": 49,
-      "note": "character 8-way back"
-    },
-    "back-idle1": {
-      "file": "char-back-idle1.png",
-      "w": 21,
-      "h": 48,
-      "note": "character 8-way back"
-    },
-    "back-walk0": {
-      "file": "char-back-walk0.png",
-      "w": 21,
-      "h": 50,
-      "note": "character 8-way back"
-    },
-    "back-walk1": {
-      "file": "char-back-walk1.png",
-      "w": 21,
-      "h": 49,
-      "note": "character 8-way back"
-    },
-    "back-walk2": {
-      "file": "char-back-walk2.png",
-      "w": 21,
-      "h": 50,
-      "note": "character 8-way back"
-    },
-    "back-walk3": {
-      "file": "char-back-walk3.png",
-      "w": 21,
-      "h": 49,
-      "note": "character 8-way back"
-    },
-    "back-left-idle0": {
-      "file": "char-back-left-idle0.png",
-      "w": 22,
-      "h": 49,
-      "note": "character 8-way back-left"
-    },
-    "back-left-idle1": {
-      "file": "char-back-left-idle1.png",
-      "w": 22,
-      "h": 48,
-      "note": "character 8-way back-left"
-    },
-    "back-left-walk0": {
-      "file": "char-back-left-walk0.png",
-      "w": 22,
-      "h": 50,
-      "note": "character 8-way back-left"
-    },
-    "back-left-walk1": {
-      "file": "char-back-left-walk1.png",
-      "w": 22,
-      "h": 49,
-      "note": "character 8-way back-left"
-    },
-    "back-left-walk2": {
-      "file": "char-back-left-walk2.png",
-      "w": 22,
-      "h": 50,
-      "note": "character 8-way back-left"
-    },
-    "back-left-walk3": {
-      "file": "char-back-left-walk3.png",
-      "w": 22,
-      "h": 49,
-      "note": "character 8-way back-left"
-    },
-    "left-idle0": {
-      "file": "char-left-idle0.png",
-      "w": 18,
-      "h": 49,
-      "note": "character 8-way left"
-    },
-    "left-idle1": {
-      "file": "char-left-idle1.png",
-      "w": 18,
-      "h": 48,
-      "note": "character 8-way left"
-    },
-    "left-walk0": {
-      "file": "char-left-walk0.png",
-      "w": 18,
-      "h": 50,
-      "note": "character 8-way left"
-    },
-    "left-walk1": {
-      "file": "char-left-walk1.png",
-      "w": 18,
-      "h": 49,
-      "note": "character 8-way left"
-    },
-    "left-walk2": {
-      "file": "char-left-walk2.png",
-      "w": 18,
-      "h": 50,
-      "note": "character 8-way left"
-    },
-    "left-walk3": {
-      "file": "char-left-walk3.png",
-      "w": 18,
-      "h": 49,
-      "note": "character 8-way left"
-    },
-    "front-left-idle0": {
-      "file": "char-front-left-idle0.png",
-      "w": 22,
-      "h": 49,
-      "note": "character 8-way front-left"
-    },
-    "front-left-idle1": {
-      "file": "char-front-left-idle1.png",
-      "w": 22,
-      "h": 48,
-      "note": "character 8-way front-left"
-    },
-    "front-left-walk0": {
-      "file": "char-front-left-walk0.png",
-      "w": 22,
-      "h": 50,
-      "note": "character 8-way front-left"
-    },
-    "front-left-walk1": {
-      "file": "char-front-left-walk1.png",
-      "w": 22,
-      "h": 49,
-      "note": "character 8-way front-left"
-    },
-    "front-left-walk2": {
-      "file": "char-front-left-walk2.png",
-      "w": 22,
-      "h": 50,
-      "note": "character 8-way front-left"
-    },
-    "front-left-walk3": {
-      "file": "char-front-left-walk3.png",
-      "w": 22,
-      "h": 49,
-      "note": "character 8-way front-left"
-    },
-    "sketch": {
-      "file": "char-sketch.png",
-      "w": 23,
-      "h": 50,
-      "note": "character sitting + sketching"
-    },
-    "guitar": {
-      "file": "char-guitar.png",
-      "w": 32,
-      "h": 50,
-      "note": "character playing guitar"
-    },
-    "cook": {
-      "file": "char-cook.png",
-      "w": 36,
-      "h": 47,
-      "note": "character cooking"
-    },
-    "game": {
-      "file": "char-game.png",
-      "w": 25,
-      "h": 50,
-      "note": "character playing a handheld game"
-    },
-    "sleep": {
-      "file": "char-sleep.png",
-      "w": 58,
-      "h": 27,
-      "note": "character asleep"
+    "frames": {
+      "char-front-idle0": {
+        "file": "char-front-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front idle"
+      },
+      "char-front-idle1": {
+        "file": "char-front-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front idle breath"
+      },
+      "char-front-walk0": {
+        "file": "char-front-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front walk 0"
+      },
+      "char-front-walk1": {
+        "file": "char-front-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front walk 1"
+      },
+      "char-front-walk2": {
+        "file": "char-front-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front walk 2"
+      },
+      "char-front-walk3": {
+        "file": "char-front-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front walk 3"
+      },
+      "char-front-right-idle0": {
+        "file": "char-front-right-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-right idle"
+      },
+      "char-front-right-idle1": {
+        "file": "char-front-right-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-right idle breath"
+      },
+      "char-front-right-walk0": {
+        "file": "char-front-right-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-right walk 0"
+      },
+      "char-front-right-walk1": {
+        "file": "char-front-right-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-right walk 1"
+      },
+      "char-front-right-walk2": {
+        "file": "char-front-right-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-right walk 2"
+      },
+      "char-front-right-walk3": {
+        "file": "char-front-right-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-right walk 3"
+      },
+      "char-right-idle0": {
+        "file": "char-right-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way right idle"
+      },
+      "char-right-idle1": {
+        "file": "char-right-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way right idle breath"
+      },
+      "char-right-walk0": {
+        "file": "char-right-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way right walk 0"
+      },
+      "char-right-walk1": {
+        "file": "char-right-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way right walk 1"
+      },
+      "char-right-walk2": {
+        "file": "char-right-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way right walk 2"
+      },
+      "char-right-walk3": {
+        "file": "char-right-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way right walk 3"
+      },
+      "char-back-right-idle0": {
+        "file": "char-back-right-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-right idle"
+      },
+      "char-back-right-idle1": {
+        "file": "char-back-right-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-right idle breath"
+      },
+      "char-back-right-walk0": {
+        "file": "char-back-right-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-right walk 0"
+      },
+      "char-back-right-walk1": {
+        "file": "char-back-right-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-right walk 1"
+      },
+      "char-back-right-walk2": {
+        "file": "char-back-right-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-right walk 2"
+      },
+      "char-back-right-walk3": {
+        "file": "char-back-right-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-right walk 3"
+      },
+      "char-back-idle0": {
+        "file": "char-back-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back idle"
+      },
+      "char-back-idle1": {
+        "file": "char-back-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back idle breath"
+      },
+      "char-back-walk0": {
+        "file": "char-back-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back walk 0"
+      },
+      "char-back-walk1": {
+        "file": "char-back-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back walk 1"
+      },
+      "char-back-walk2": {
+        "file": "char-back-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back walk 2"
+      },
+      "char-back-walk3": {
+        "file": "char-back-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back walk 3"
+      },
+      "char-back-left-idle0": {
+        "file": "char-back-left-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-left idle"
+      },
+      "char-back-left-idle1": {
+        "file": "char-back-left-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-left idle breath"
+      },
+      "char-back-left-walk0": {
+        "file": "char-back-left-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-left walk 0"
+      },
+      "char-back-left-walk1": {
+        "file": "char-back-left-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-left walk 1"
+      },
+      "char-back-left-walk2": {
+        "file": "char-back-left-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-left walk 2"
+      },
+      "char-back-left-walk3": {
+        "file": "char-back-left-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way back-left walk 3"
+      },
+      "char-left-idle0": {
+        "file": "char-left-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way left idle"
+      },
+      "char-left-idle1": {
+        "file": "char-left-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way left idle breath"
+      },
+      "char-left-walk0": {
+        "file": "char-left-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way left walk 0"
+      },
+      "char-left-walk1": {
+        "file": "char-left-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way left walk 1"
+      },
+      "char-left-walk2": {
+        "file": "char-left-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way left walk 2"
+      },
+      "char-left-walk3": {
+        "file": "char-left-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way left walk 3"
+      },
+      "char-front-left-idle0": {
+        "file": "char-front-left-idle0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-left idle"
+      },
+      "char-front-left-idle1": {
+        "file": "char-front-left-idle1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-left idle breath"
+      },
+      "char-front-left-walk0": {
+        "file": "char-front-left-walk0.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-left walk 0"
+      },
+      "char-front-left-walk1": {
+        "file": "char-front-left-walk1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-left walk 1"
+      },
+      "char-front-left-walk2": {
+        "file": "char-front-left-walk2.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-left walk 2"
+      },
+      "char-front-left-walk3": {
+        "file": "char-front-left-walk3.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "8-way front-left walk 3"
+      },
+      "char-sketch": {
+        "file": "char-sketch.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "sitting + sketching"
+      },
+      "char-guitar": {
+        "file": "char-guitar.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "playing guitar"
+      },
+      "char-guitar-1": {
+        "file": "char-guitar-1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "playing guitar, strum up"
+      },
+      "char-cook": {
+        "file": "char-cook.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "cooking at the counter"
+      },
+      "char-cook-1": {
+        "file": "char-cook-1.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "cooking, steam drift"
+      },
+      "char-game": {
+        "file": "char-game.png",
+        "w": 56,
+        "h": 64,
+        "anchor": {
+          "x": 28,
+          "y": 60
+        },
+        "note": "handheld game + headphones"
+      },
+      "char-sleep": {
+        "file": "char-sleep.png",
+        "w": 60,
+        "h": 32,
+        "anchor": {
+          "x": 30,
+          "y": 30
+        },
+        "note": "asleep under the blanket"
+      }
+    }
+  },
+  "outdoor": {
+    "paletteVersion": "cottage-24",
+    "palette": [
+      "#2b1e1b",
+      "#462e26",
+      "#70462d",
+      "#a56c40",
+      "#c9915c",
+      "#f3e4cb",
+      "#c6b08e",
+      "#91999e",
+      "#5c6368",
+      "#ffd17a",
+      "#cd914a",
+      "#b05a5e",
+      "#d38882",
+      "#5b9160",
+      "#366243",
+      "#747e84",
+      "#f0c6a4",
+      "#d6a480",
+      "#3b2930",
+      "#5b3b40",
+      "#8aa9c9",
+      "#6c8bac",
+      "#b8cbde",
+      "#f4efe4"
+    ],
+    "anchor": "bottom-center (per-frame anchor in frames[name])",
+    "frames": {
+      "out-ground-grass-0": {
+        "file": "out-ground-grass-0.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, grass variant 0"
+      },
+      "out-ground-grass-1": {
+        "file": "out-ground-grass-1.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, grass variant 1"
+      },
+      "out-ground-grass-2": {
+        "file": "out-ground-grass-2.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, grass variant 2"
+      },
+      "out-ground-dirt-0": {
+        "file": "out-ground-dirt-0.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, dirt variant 0"
+      },
+      "out-ground-dirt-1": {
+        "file": "out-ground-dirt-1.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, dirt variant 1"
+      },
+      "out-ground-soil-0": {
+        "file": "out-ground-soil-0.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, soil variant 0"
+      },
+      "out-ground-stone-0": {
+        "file": "out-ground-stone-0.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, stone variant 0"
+      },
+      "out-ground-stone-1": {
+        "file": "out-ground-stone-1.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, stone variant 1"
+      },
+      "out-ground-asphalt-0": {
+        "file": "out-ground-asphalt-0.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, asphalt variant 0"
+      },
+      "out-ground-asphalt-1": {
+        "file": "out-ground-asphalt-1.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "ground tile, asphalt variant 1"
+      },
+      "out-water-0": {
+        "file": "out-water-0.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "river tile frame 0"
+      },
+      "out-water-1": {
+        "file": "out-water-1.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "river tile frame 1"
+      },
+      "out-water-2": {
+        "file": "out-water-2.png",
+        "w": 32,
+        "h": 16,
+        "anchor": {
+          "x": 16,
+          "y": 0
+        },
+        "kind": "tile",
+        "note": "river tile frame 2"
+      },
+      "out-tree-street": {
+        "file": "out-tree-street.png",
+        "w": 50,
+        "h": 68,
+        "anchor": {
+          "x": 25,
+          "y": 64
+        },
+        "kind": "prop",
+        "note": "street tree"
+      },
+      "out-tree-willow": {
+        "file": "out-tree-willow.png",
+        "w": 62,
+        "h": 80,
+        "anchor": {
+          "x": 31,
+          "y": 76
+        },
+        "kind": "prop",
+        "note": "willow"
+      },
+      "out-bush": {
+        "file": "out-bush.png",
+        "w": 34,
+        "h": 26,
+        "anchor": {
+          "x": 17,
+          "y": 22
+        },
+        "kind": "prop",
+        "note": "bush"
+      },
+      "out-tuft-0": {
+        "file": "out-tuft-0.png",
+        "w": 11,
+        "h": 10,
+        "anchor": {
+          "x": 5,
+          "y": 7
+        },
+        "kind": "prop",
+        "note": "grass tuft"
+      },
+      "out-tuft-1": {
+        "file": "out-tuft-1.png",
+        "w": 11,
+        "h": 10,
+        "anchor": {
+          "x": 5,
+          "y": 7
+        },
+        "kind": "prop",
+        "note": "grass tuft"
+      },
+      "out-flower-0": {
+        "file": "out-flower-0.png",
+        "w": 11,
+        "h": 13,
+        "anchor": {
+          "x": 5,
+          "y": 10
+        },
+        "kind": "prop",
+        "note": "tiny flower"
+      },
+      "out-flower-1": {
+        "file": "out-flower-1.png",
+        "w": 11,
+        "h": 13,
+        "anchor": {
+          "x": 5,
+          "y": 10
+        },
+        "kind": "prop",
+        "note": "tiny flower"
+      },
+      "out-flower-2": {
+        "file": "out-flower-2.png",
+        "w": 11,
+        "h": 13,
+        "anchor": {
+          "x": 5,
+          "y": 10
+        },
+        "kind": "prop",
+        "note": "tiny flower"
+      },
+      "out-flower-3": {
+        "file": "out-flower-3.png",
+        "w": 11,
+        "h": 13,
+        "anchor": {
+          "x": 5,
+          "y": 10
+        },
+        "kind": "prop",
+        "note": "tiny flower"
+      },
+      "out-reeds-0": {
+        "file": "out-reeds-0.png",
+        "w": 44,
+        "h": 38,
+        "anchor": {
+          "x": 22,
+          "y": 34
+        },
+        "kind": "prop",
+        "note": "reeds frame {i}"
+      },
+      "out-reeds-1": {
+        "file": "out-reeds-1.png",
+        "w": 44,
+        "h": 38,
+        "anchor": {
+          "x": 22,
+          "y": 34
+        },
+        "kind": "prop",
+        "note": "reeds frame {i}"
+      },
+      "out-fence-post": {
+        "file": "out-fence-post.png",
+        "w": 12,
+        "h": 24,
+        "anchor": {
+          "x": 6,
+          "y": 21
+        },
+        "kind": "prop",
+        "note": "fence post"
+      },
+      "out-streetlamp": {
+        "file": "out-streetlamp.png",
+        "w": 24,
+        "h": 60,
+        "anchor": {
+          "x": 12,
+          "y": 56
+        },
+        "kind": "prop",
+        "note": "lamp off"
+      },
+      "out-streetlamp-on": {
+        "file": "out-streetlamp-on.png",
+        "w": 24,
+        "h": 60,
+        "anchor": {
+          "x": 12,
+          "y": 56
+        },
+        "kind": "prop",
+        "note": "lamp on"
+      },
+      "out-bench": {
+        "file": "out-bench.png",
+        "w": 48,
+        "h": 32,
+        "anchor": {
+          "x": 24,
+          "y": 28
+        },
+        "kind": "prop",
+        "note": "park bench"
+      },
+      "out-street-sign": {
+        "file": "out-street-sign.png",
+        "w": 32,
+        "h": 52,
+        "anchor": {
+          "x": 16,
+          "y": 48
+        },
+        "kind": "prop",
+        "note": "street sign"
+      },
+      "out-park-sign": {
+        "file": "out-park-sign.png",
+        "w": 32,
+        "h": 52,
+        "anchor": {
+          "x": 16,
+          "y": 48
+        },
+        "kind": "prop",
+        "note": "park sign"
+      },
+      "out-planter": {
+        "file": "out-planter.png",
+        "w": 28,
+        "h": 26,
+        "anchor": {
+          "x": 14,
+          "y": 22
+        },
+        "kind": "prop",
+        "note": "planter"
+      },
+      "out-bicycle": {
+        "file": "out-bicycle.png",
+        "w": 40,
+        "h": 34,
+        "anchor": {
+          "x": 20,
+          "y": 30
+        },
+        "kind": "prop",
+        "note": "bicycle"
+      },
+      "out-gate": {
+        "file": "out-gate.png",
+        "w": 34,
+        "h": 44,
+        "anchor": {
+          "x": 17,
+          "y": 40
+        },
+        "kind": "prop",
+        "note": "yard gate"
+      },
+      "out-bridge-rail": {
+        "file": "out-bridge-rail.png",
+        "w": 30,
+        "h": 30,
+        "anchor": {
+          "x": 15,
+          "y": 26
+        },
+        "kind": "prop",
+        "note": "bridge rail"
+      },
+      "out-bridge-deck": {
+        "file": "out-bridge-deck.png",
+        "w": 90,
+        "h": 58,
+        "anchor": {
+          "x": 36,
+          "y": 4
+        },
+        "kind": "prop",
+        "note": "3x2 stone bridge deck"
+      },
+      "out-clothesline-0": {
+        "file": "out-clothesline-0.png",
+        "w": 66,
+        "h": 50,
+        "anchor": {
+          "x": 33,
+          "y": 46
+        },
+        "kind": "prop",
+        "note": "laundry frame {i}"
+      },
+      "out-clothesline-1": {
+        "file": "out-clothesline-1.png",
+        "w": 66,
+        "h": 50,
+        "anchor": {
+          "x": 33,
+          "y": 46
+        },
+        "kind": "prop",
+        "note": "laundry frame {i}"
+      },
+      "out-flowerbed": {
+        "file": "out-flowerbed.png",
+        "w": 62,
+        "h": 34,
+        "anchor": {
+          "x": 31,
+          "y": 30
+        },
+        "kind": "prop",
+        "note": "flower bed"
+      },
+      "out-doormat": {
+        "file": "out-doormat.png",
+        "w": 32,
+        "h": 18,
+        "anchor": {
+          "x": 16,
+          "y": 14
+        },
+        "kind": "prop",
+        "note": "doormat"
+      },
+      "out-stone-step": {
+        "file": "out-stone-step.png",
+        "w": 44,
+        "h": 22,
+        "anchor": {
+          "x": 22,
+          "y": 18
+        },
+        "kind": "prop",
+        "note": "stone step"
+      },
+      "out-cottage-door": {
+        "file": "out-cottage-door.png",
+        "w": 52,
+        "h": 72,
+        "anchor": {
+          "x": 26,
+          "y": 68
+        },
+        "kind": "prop",
+        "note": "cottage door"
+      },
+      "out-shop-bakery": {
+        "file": "out-shop-bakery.png",
+        "w": 108,
+        "h": 72,
+        "anchor": {
+          "x": 54,
+          "y": 68
+        },
+        "kind": "prop",
+        "note": "bakery shop front"
+      },
+      "out-shop-book": {
+        "file": "out-shop-book.png",
+        "w": 108,
+        "h": 72,
+        "anchor": {
+          "x": 54,
+          "y": 68
+        },
+        "kind": "prop",
+        "note": "book shop front"
+      },
+      "out-shop-noodle": {
+        "file": "out-shop-noodle.png",
+        "w": 108,
+        "h": 72,
+        "anchor": {
+          "x": 54,
+          "y": 68
+        },
+        "kind": "prop",
+        "note": "noodle shop front"
+      },
+      "out-treeline": {
+        "file": "out-treeline.png",
+        "w": 76,
+        "h": 54,
+        "anchor": {
+          "x": 38,
+          "y": 50
+        },
+        "kind": "prop",
+        "note": "backdrop treeline"
+      }
     }
   }
 }
