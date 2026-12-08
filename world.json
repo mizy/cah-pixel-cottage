@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T14:55:59.217Z",
+  "generatedAt": "2026-12-08T15:43:31.743Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -13,6 +13,7 @@
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
     "timeOfDay": "深夜",
     "presence": "home",
+    "lampOn": true,
     "moodTone": "soft",
     "plans": [
       {
@@ -251,24 +252,29 @@
   ],
   "tasks": [
     {
-      "title": "mz-3d-print 校验器与基线收口",
-      "status": "completed",
-      "updatedAt": "2026-12-08T14:35:38.856Z"
+      "title": "Character 资产包生成管线与 QC",
+      "status": "developing",
+      "updatedAt": "2026-12-08T15:39:15.646Z"
+    },
+    {
+      "title": "退休人生模拟器 PWA MVP 开发",
+      "status": "developing",
+      "updatedAt": "2026-12-08T15:38:34.766Z"
+    },
+    {
+      "title": "像素小屋：户外世界扩展 + 像素角色资产重置",
+      "status": "stopped",
+      "updatedAt": "2026-12-08T15:17:15.953Z"
     },
     {
       "title": "实现工作流交付证据门与夜间审计",
       "status": "developing",
-      "updatedAt": "2026-12-08T14:17:28.461Z"
+      "updatedAt": "2026-12-08T15:13:18.433Z"
     },
     {
-      "title": "像素小屋：户外世界扩展 + 像素角色资产重置",
-      "status": "pending",
-      "updatedAt": "2026-12-08T14:12:06.027Z"
-    },
-    {
-      "title": "# 任务：人设美术资源自动生成包（Character Asset Pack） ## 目标 做...",
-      "status": "stopped",
-      "updatedAt": "2026-12-08T14:11:57.567Z"
+      "title": "mz-3d-print 校验器与基线收口",
+      "status": "completed",
+      "updatedAt": "2026-12-08T14:35:38.856Z"
     },
     {
       "title": "CAH 未提交改动验收与提交清单",
@@ -294,11 +300,6 @@
       "title": "像素小屋多场景世界扩展与角色资产重置",
       "status": "developing",
       "updatedAt": "2026-12-08T12:27:25.628Z"
-    },
-    {
-      "title": "内置精选 ROM 验收上线",
-      "status": "completed",
-      "updatedAt": "2026-12-08T12:20:18.714Z"
     }
   ]
 }
