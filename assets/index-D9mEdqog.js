@@ -6392,7 +6392,7 @@ return new `+this.key+`();
           <time>${se(H.updatedAt)}</time>
         </li>`).join("");return{title:"CAH 最近任务",sub:`最近 ${D.tasks.length} 个任务的标题与状态 · 不读取 outputs`,body:`
           <div class="panel-note">任务板只同步标题、状态和更新时间，纯静态快照。</div>
-          <ol class="task-list">${W}</ol>`}}const B=new Date().toISOString().slice(0,10),G=D.travel.filter(W=>W.status!=="completed"&&(!W.scheduledDate||W.scheduledDate>=B)),X=D.travel.filter(W=>W.status!=="completed"&&(!W.scheduledDate||W.scheduledDate<B)),U=D.travel.filter(W=>W.status==="completed"),O=W=>W.map(H=>`
+          <ol class="task-list">${W}</ol>`}}const B=new Date().toISOString().slice(0,10),G=D.travel.filter(W=>W.status!=="completed"&&(!W.scheduledDate||W.scheduledDate>=B)),X=D.travel.filter(W=>W.status!=="completed"&&!!W.scheduledDate&&W.scheduledDate<B),U=D.travel.filter(W=>W.status==="completed"),O=W=>W.map(H=>`
       <li class="travel-entry">
         <div class="travel-top">
           <strong>${Mt(H.title)}</strong>
