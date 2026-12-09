@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T04:10:05.220Z",
+  "generatedAt": "2026-12-09T06:10:04.618Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,9 +11,9 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "上午",
+    "timeOfDay": "中午",
     "presence": "home",
-    "lampOn": true,
+    "lampOn": false,
     "moodTone": "soft",
     "plans": [
       {
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-09T04:52:43.555Z",
+      "text": "中午这一段，留给小屋慢慢说。"
+    },
     {
       "at": "2026-12-09T03:22:56.556Z",
       "text": "中午这一段，留给小屋慢慢说。"
@@ -100,10 +104,6 @@
     {
       "at": "2026-12-07T07:03:03.011Z",
       "text": "下午的光和心情，记在本机就好。"
-    },
-    {
-      "at": "2026-12-07T05:21:36.392Z",
-      "text": "中午这一段，留给小屋慢慢说。"
     }
   ],
   "travel": [
@@ -217,6 +217,17 @@
       ]
     },
     {
+      "title": "仓前老街吃羊肉面＋塘河走一段",
+      "destination": "仓前老街",
+      "status": "completed",
+      "scheduledDate": "2026-12-09",
+      "highlights": [
+        "羊肉面",
+        "塘河石拱桥",
+        "白墙黑瓦的老街"
+      ]
+    },
+    {
       "title": "余杭南湖冬日晨走",
       "destination": "余杭南湖公园",
       "status": "completed",
@@ -237,29 +248,23 @@
         "坐船从林子里穿过去",
         "沿湖步道走一段"
       ]
-    },
-    {
-      "title": "青山湖水上森林红杉",
-      "destination": "青山湖",
-      "status": "completed",
-      "scheduledDate": "2026-12-06",
-      "highlights": [
-        "水上森林红杉倒影",
-        "坐船从林子里穿过去",
-        "等一个晴天去"
-      ]
     }
   ],
   "tasks": [
     {
       "title": "退休人生模拟器 PWA MVP 开发",
-      "status": "developing",
-      "updatedAt": "2026-12-09T04:00:17.563Z"
+      "status": "paused",
+      "updatedAt": "2026-12-09T06:00:09.708Z"
     },
     {
       "title": "像素小屋多场景世界扩展与角色资产重置",
-      "status": "developing",
-      "updatedAt": "2026-12-09T04:00:15.727Z"
+      "status": "paused",
+      "updatedAt": "2026-12-09T06:00:08.083Z"
+    },
+    {
+      "title": "基金持仓日报推送（skill: fund-daily）",
+      "status": "waiting",
+      "updatedAt": "2026-12-09T05:31:16.713Z"
     },
     {
       "title": "nano-free 免费模型定时更新",
@@ -295,11 +300,6 @@
       "title": "像素小屋：户外世界扩展 + 像素角色资产重置",
       "status": "stopped",
       "updatedAt": "2026-12-08T15:17:15.953Z"
-    },
-    {
-      "title": "mz-3d-print 校验器与基线收口",
-      "status": "completed",
-      "updatedAt": "2026-12-08T14:35:38.856Z"
     }
   ]
 }
