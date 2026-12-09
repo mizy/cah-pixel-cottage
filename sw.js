@@ -1,11 +1,12 @@
 /* CAH Pixel Cottage shell cache — no backend, no third-party runtime calls. */
-const VERSION = 'cottage-v5-2';
+const VERSION = 'cottage-v5-5';
 const CORE = [
   './',
   './index.html',
   './404.html',
   './favicon.svg',
   './world.json',
+  './world/scenes.json',
   './assets/iso/manifest.json',
   './assets/iso/bed.png',
   './assets/iso/desk.png',
@@ -46,11 +47,30 @@ for (const dir of DIRECTIONS) {
   for (let i = 0; i < 4; i += 1) CORE.push(`./assets/iso/char-${dir}-walk${i}.png`);
 }
 
+/** Manifest is the single owner of the outdoor frame list; cache it verbatim. */
+async function coreUrls() {
+  const urls = CORE.slice();
+  try {
+    const response = await fetch('./assets/iso/manifest.json', { cache: 'no-cache' });
+    if (!response.ok) return urls;
+    const manifest = await response.json();
+    for (const [key, spec] of Object.entries((manifest.outdoor && manifest.outdoor.frames) || {})) {
+      urls.push(`./assets/iso/${spec.file || `${key}.png`}`);
+    }
+  } catch {
+    // First install offline: keep the static CORE list.
+  }
+  return urls;
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(VERSION)
-      .then((cache) => Promise.allSettled(CORE.map((url) => cache.add(url))))
+      .then(async (cache) => {
+        const urls = await coreUrls();
+        await Promise.allSettled(urls.map((url) => cache.add(url)));
+      })
       .then(() => self.skipWaiting()),
   );
 });

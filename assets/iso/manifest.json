@@ -1042,8 +1042,8 @@
       },
       "out-reeds-0": {
         "file": "out-reeds-0.png",
-        "w": 44,
-        "h": 38,
+        "w": 46,
+        "h": 40,
         "anchor": {
           "x": 22,
           "y": 34
@@ -1053,8 +1053,8 @@
       },
       "out-reeds-1": {
         "file": "out-reeds-1.png",
-        "w": 44,
-        "h": 38,
+        "w": 46,
+        "h": 40,
         "anchor": {
           "x": 22,
           "y": 34
@@ -1150,6 +1150,39 @@
         "kind": "prop",
         "note": "bicycle"
       },
+      "out-duck": {
+        "file": "out-duck.png",
+        "w": 24,
+        "h": 20,
+        "anchor": {
+          "x": 12,
+          "y": 16
+        },
+        "kind": "prop",
+        "note": "floating waterbird"
+      },
+      "out-water-jar": {
+        "file": "out-water-jar.png",
+        "w": 28,
+        "h": 32,
+        "anchor": {
+          "x": 14,
+          "y": 28
+        },
+        "kind": "prop",
+        "note": "corner water jar"
+      },
+      "out-rain-boots": {
+        "file": "out-rain-boots.png",
+        "w": 22,
+        "h": 20,
+        "anchor": {
+          "x": 11,
+          "y": 16
+        },
+        "kind": "prop",
+        "note": "pair of rain boots"
+      },
       "out-gate": {
         "file": "out-gate.png",
         "w": 34,
@@ -1174,14 +1207,14 @@
       },
       "out-bridge-deck": {
         "file": "out-bridge-deck.png",
-        "w": 90,
-        "h": 58,
+        "w": 104,
+        "h": 62,
         "anchor": {
-          "x": 36,
+          "x": 50,
           "y": 4
         },
         "kind": "prop",
-        "note": "3x2 stone bridge deck"
+        "note": "3x2 stone bridge deck with arch"
       },
       "out-clothesline-0": {
         "file": "out-clothesline-0.png",
@@ -1251,41 +1284,101 @@
       },
       "out-shop-bakery": {
         "file": "out-shop-bakery.png",
-        "w": 108,
-        "h": 72,
+        "w": 126,
+        "h": 81,
         "anchor": {
           "x": 54,
-          "y": 68
+          "y": 74
         },
         "kind": "prop",
-        "note": "bakery shop front"
+        "note": "bakery shop front (eave lifted 6 px)",
+        "panes": [
+          {
+            "x": 12,
+            "y": 40,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "x": 70,
+            "y": 40,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "x": 48,
+            "y": 42,
+            "w": 12,
+            "h": 12
+          }
+        ]
       },
       "out-shop-book": {
         "file": "out-shop-book.png",
-        "w": 108,
-        "h": 72,
+        "w": 126,
+        "h": 87,
         "anchor": {
           "x": 54,
-          "y": 68
+          "y": 80
         },
         "kind": "prop",
-        "note": "book shop front"
+        "note": "book shop front (eave lifted 12 px)",
+        "panes": [
+          {
+            "x": 12,
+            "y": 46,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "x": 70,
+            "y": 46,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "x": 48,
+            "y": 48,
+            "w": 12,
+            "h": 12
+          }
+        ]
       },
       "out-shop-noodle": {
         "file": "out-shop-noodle.png",
-        "w": 108,
-        "h": 72,
+        "w": 126,
+        "h": 75,
         "anchor": {
           "x": 54,
           "y": 68
         },
         "kind": "prop",
-        "note": "noodle shop front"
+        "note": "noodle shop front (eave lifted 0 px)",
+        "panes": [
+          {
+            "x": 12,
+            "y": 34,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "x": 70,
+            "y": 34,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "x": 48,
+            "y": 36,
+            "w": 12,
+            "h": 12
+          }
+        ]
       },
       "out-treeline": {
         "file": "out-treeline.png",
-        "w": 76,
-        "h": 54,
+        "w": 100,
+        "h": 56,
         "anchor": {
           "x": 38,
           "y": 50
