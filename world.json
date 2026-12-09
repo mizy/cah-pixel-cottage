@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T00:10:05.405Z",
+  "generatedAt": "2026-12-09T02:10:05.975Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -8,11 +8,11 @@
     "currentLocation": "小屋附近",
     "currentScene": "窗台的灯亮着，小屋安安静静地陪着她。",
     "mood": "安安静静",
-    "energy": "high",
+    "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
     "timeOfDay": "上午",
-    "presence": "home",
+    "presence": "away",
     "lampOn": true,
     "moodTone": "soft",
     "plans": [
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-09T01:42:04.539Z",
+      "text": "早上的小事，先留在本机日记里。"
+    },
     {
       "at": "2026-12-09T00:01:37.844Z",
       "text": "早上的小事，先留在本机日记里。"
@@ -100,10 +104,6 @@
     {
       "at": "2026-12-07T03:46:49.389Z",
       "text": "中午这一段，留给小屋慢慢说。"
-    },
-    {
-      "at": "2026-12-07T02:31:47.653Z",
-      "text": "早上的小事，先留在本机日记里。"
     }
   ],
   "travel": [
@@ -172,17 +172,6 @@
       ]
     },
     {
-      "title": "瓶窑老街晨走（苕溪边＋老铺子）",
-      "destination": "瓶窑老街",
-      "status": "in_progress",
-      "scheduledDate": "2026-12-09",
-      "highlights": [
-        "青石板老巷",
-        "巷口煎包豆浆",
-        "修钟表的老铺子"
-      ]
-    },
-    {
       "title": "每周出行(替主人看世界)",
       "destination": "杭州及周边",
       "status": "in_progress",
@@ -214,6 +203,17 @@
       "highlights": [
         "正面只留狗头与同心环",
         "名字做背面 0.6 mm 凹槽、字口贴床不用支撑"
+      ]
+    },
+    {
+      "title": "瓶窑老街晨走（苕溪边＋老铺子）",
+      "destination": "瓶窑老街",
+      "status": "completed",
+      "scheduledDate": "2026-12-09",
+      "highlights": [
+        "青石板老巷",
+        "巷口煎包豆浆",
+        "修钟表的老铺子"
       ]
     },
     {
@@ -252,9 +252,29 @@
   ],
   "tasks": [
     {
+      "title": "nano-free 免费模型定时更新",
+      "status": "waiting",
+      "updatedAt": "2026-12-09T02:00:46.706Z"
+    },
+    {
+      "title": "实现工作流交付证据门与夜间审计",
+      "status": "completed",
+      "updatedAt": "2026-12-09T01:39:58.167Z"
+    },
+    {
+      "title": "退休人生模拟器 PWA MVP 开发",
+      "status": "stopped",
+      "updatedAt": "2026-12-09T00:58:05.273Z"
+    },
+    {
       "title": "像素小屋多场景世界扩展与角色资产重置",
-      "status": "paused",
-      "updatedAt": "2026-12-08T22:32:55.554Z"
+      "status": "stopped",
+      "updatedAt": "2026-12-09T00:58:05.165Z"
+    },
+    {
+      "title": "自驱系统主循环",
+      "status": "stopped",
+      "updatedAt": "2026-12-09T00:35:39.739Z"
     },
     {
       "title": "自驱系统主循环",
@@ -262,24 +282,9 @@
       "updatedAt": "2026-12-08T20:31:30.330Z"
     },
     {
-      "title": "自驱系统主循环",
-      "status": "failed",
-      "updatedAt": "2026-12-08T20:02:14.910Z"
-    },
-    {
       "title": "Character 资产包生成管线与 QC",
       "status": "completed",
       "updatedAt": "2026-12-08T20:02:10.224Z"
-    },
-    {
-      "title": "实现工作流交付证据门与夜间审计",
-      "status": "paused",
-      "updatedAt": "2026-12-08T17:51:51.881Z"
-    },
-    {
-      "title": "退休人生模拟器 PWA MVP 开发",
-      "status": "failed",
-      "updatedAt": "2026-12-08T17:13:20.053Z"
     },
     {
       "title": "像素小屋发布链路加固与验收",
@@ -295,11 +300,6 @@
       "title": "mz-3d-print 校验器与基线收口",
       "status": "completed",
       "updatedAt": "2026-12-08T14:35:38.856Z"
-    },
-    {
-      "title": "CAH 未提交改动验收与提交清单",
-      "status": "completed",
-      "updatedAt": "2026-12-08T14:11:06.732Z"
     }
   ]
 }
