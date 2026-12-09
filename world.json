@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T12:10:06.003Z",
+  "generatedAt": "2026-12-09T14:10:05.791Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "傍晚",
+    "timeOfDay": "晚间",
     "presence": "home",
     "lampOn": false,
     "moodTone": "soft",
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-09T13:36:02.295Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-09T11:34:03.719Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -99,10 +103,6 @@
     },
     {
       "at": "2026-12-07T14:54:09.197Z",
-      "text": "傍晚的小事，收进本机日记里。"
-    },
-    {
-      "at": "2026-12-07T13:37:53.142Z",
       "text": "傍晚的小事，收进本机日记里。"
     }
   ],
@@ -252,6 +252,16 @@
   ],
   "tasks": [
     {
+      "title": "退休人生像素游戏化",
+      "status": "completed",
+      "updatedAt": "2026-12-09T14:07:40.116Z"
+    },
+    {
+      "title": "nano-agent 缓存与成本三项改动",
+      "status": "completed",
+      "updatedAt": "2026-12-09T13:17:22.863Z"
+    },
+    {
       "title": "像素小屋多场景世界扩展与角色资产重置",
       "status": "stopped",
       "updatedAt": "2026-12-09T06:56:02.700Z"
@@ -290,16 +300,6 @@
       "title": "Character 资产包生成管线与 QC",
       "status": "completed",
       "updatedAt": "2026-12-08T20:02:10.224Z"
-    },
-    {
-      "title": "像素小屋发布链路加固与验收",
-      "status": "completed",
-      "updatedAt": "2026-12-08T16:18:38.394Z"
-    },
-    {
-      "title": "像素小屋：户外世界扩展 + 像素角色资产重置",
-      "status": "stopped",
-      "updatedAt": "2026-12-08T15:17:15.953Z"
     }
   ]
 }
