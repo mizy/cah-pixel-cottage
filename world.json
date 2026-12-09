@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T06:10:04.618Z",
+  "generatedAt": "2026-12-09T08:10:05.349Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "中午",
+    "timeOfDay": "下午",
     "presence": "home",
     "lampOn": false,
     "moodTone": "soft",
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-09T06:37:44.101Z",
+      "text": "下午的光和心情，记在本机就好。"
+    },
     {
       "at": "2026-12-09T04:52:43.555Z",
       "text": "中午这一段，留给小屋慢慢说。"
@@ -99,10 +103,6 @@
     },
     {
       "at": "2026-12-07T08:42:47.282Z",
-      "text": "下午的光和心情，记在本机就好。"
-    },
-    {
-      "at": "2026-12-07T07:03:03.011Z",
       "text": "下午的光和心情，记在本机就好。"
     }
   ],
@@ -252,14 +252,14 @@
   ],
   "tasks": [
     {
-      "title": "退休人生模拟器 PWA MVP 开发",
-      "status": "paused",
-      "updatedAt": "2026-12-09T06:00:09.708Z"
+      "title": "像素小屋多场景世界扩展与角色资产重置",
+      "status": "stopped",
+      "updatedAt": "2026-12-09T06:56:02.700Z"
     },
     {
-      "title": "像素小屋多场景世界扩展与角色资产重置",
-      "status": "paused",
-      "updatedAt": "2026-12-09T06:00:08.083Z"
+      "title": "退休人生模拟器 PWA MVP 开发",
+      "status": "completed",
+      "updatedAt": "2026-12-09T06:25:07.792Z"
     },
     {
       "title": "基金持仓日报推送（skill: fund-daily）",
