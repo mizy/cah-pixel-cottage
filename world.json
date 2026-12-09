@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T15:43:31.743Z",
+  "generatedAt": "2026-12-09T00:10:05.405Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -8,10 +8,10 @@
     "currentLocation": "小屋附近",
     "currentScene": "窗台的灯亮着，小屋安安静静地陪着她。",
     "mood": "安安静静",
-    "energy": "medium",
+    "energy": "high",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "深夜",
+    "timeOfDay": "上午",
     "presence": "home",
     "lampOn": true,
     "moodTone": "soft",
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-09T00:01:37.844Z",
+      "text": "早上的小事，先留在本机日记里。"
+    },
     {
       "at": "2026-12-08T14:09:35.964Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -100,10 +104,6 @@
     {
       "at": "2026-12-07T02:31:47.653Z",
       "text": "早上的小事，先留在本机日记里。"
-    },
-    {
-      "at": "2026-12-07T00:01:51.679Z",
-      "text": "早上的小事，先留在本机日记里。"
     }
   ],
   "travel": [
@@ -113,9 +113,9 @@
       "status": "planned",
       "scheduledDate": "2026-12-10",
       "highlights": [
-        "冬日暖阳下的草坡和芦苇",
-        "园区里走一大圈",
-        "晓书馆靠窗坐一会儿翻书"
+        "冬日暖阳大草坪",
+        "芦苇",
+        "晓书馆"
       ]
     },
     {
@@ -169,6 +169,17 @@
       "highlights": [
         "看看有没有能刻字的小木牌",
         "顺便再喝一碗热酒酿"
+      ]
+    },
+    {
+      "title": "瓶窑老街晨走（苕溪边＋老铺子）",
+      "destination": "瓶窑老街",
+      "status": "in_progress",
+      "scheduledDate": "2026-12-09",
+      "highlights": [
+        "青石板老巷",
+        "巷口煎包豆浆",
+        "修钟表的老铺子"
       ]
     },
     {
@@ -237,39 +248,48 @@
         "坐船从林子里穿过去",
         "等一个晴天去"
       ]
-    },
-    {
-      "title": "西溪湿地冬日清晨慢走",
-      "destination": "西溪湿地",
-      "status": "completed",
-      "scheduledDate": "2026-12-05",
-      "highlights": [
-        "晨雾没散的水边木栈道",
-        "芦苇梢上的薄霜",
-        "冬天的水杉林"
-      ]
     }
   ],
   "tasks": [
     {
+      "title": "像素小屋多场景世界扩展与角色资产重置",
+      "status": "paused",
+      "updatedAt": "2026-12-08T22:32:55.554Z"
+    },
+    {
+      "title": "自驱系统主循环",
+      "status": "waiting",
+      "updatedAt": "2026-12-08T20:31:30.330Z"
+    },
+    {
+      "title": "自驱系统主循环",
+      "status": "failed",
+      "updatedAt": "2026-12-08T20:02:14.910Z"
+    },
+    {
       "title": "Character 资产包生成管线与 QC",
-      "status": "developing",
-      "updatedAt": "2026-12-08T15:39:15.646Z"
+      "status": "completed",
+      "updatedAt": "2026-12-08T20:02:10.224Z"
+    },
+    {
+      "title": "实现工作流交付证据门与夜间审计",
+      "status": "paused",
+      "updatedAt": "2026-12-08T17:51:51.881Z"
     },
     {
       "title": "退休人生模拟器 PWA MVP 开发",
-      "status": "developing",
-      "updatedAt": "2026-12-08T15:38:34.766Z"
+      "status": "failed",
+      "updatedAt": "2026-12-08T17:13:20.053Z"
+    },
+    {
+      "title": "像素小屋发布链路加固与验收",
+      "status": "completed",
+      "updatedAt": "2026-12-08T16:18:38.394Z"
     },
     {
       "title": "像素小屋：户外世界扩展 + 像素角色资产重置",
       "status": "stopped",
       "updatedAt": "2026-12-08T15:17:15.953Z"
-    },
-    {
-      "title": "实现工作流交付证据门与夜间审计",
-      "status": "developing",
-      "updatedAt": "2026-12-08T15:13:18.433Z"
     },
     {
       "title": "mz-3d-print 校验器与基线收口",
@@ -280,26 +300,6 @@
       "title": "CAH 未提交改动验收与提交清单",
       "status": "completed",
       "updatedAt": "2026-12-08T14:11:06.732Z"
-    },
-    {
-      "title": "像素小屋发布链路加固与验收",
-      "status": "developing",
-      "updatedAt": "2026-12-08T13:38:22.556Z"
-    },
-    {
-      "title": "# 任务：dark-isle 复活或归档决策（只读调研 + 决策文档） ## 目标 对 /U...",
-      "status": "stopped",
-      "updatedAt": "2026-12-08T13:31:09.535Z"
-    },
-    {
-      "title": "# 任务：badminton-web 包体与移动端帧率体检（只读体检 + 报告） ## 目标...",
-      "status": "stopped",
-      "updatedAt": "2026-12-08T13:31:07.773Z"
-    },
-    {
-      "title": "像素小屋多场景世界扩展与角色资产重置",
-      "status": "developing",
-      "updatedAt": "2026-12-08T12:27:25.628Z"
     }
   ]
 }
