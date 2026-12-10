@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T00:10:05.925Z",
+  "generatedAt": "2026-12-10T02:10:06.253Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-10T01:31:45.363Z",
+      "text": "早上的小事，先留在本机日记里。"
+    },
     {
       "at": "2026-12-10T00:01:42.508Z",
       "text": "早上的小事，先留在本机日记里。"
@@ -99,10 +103,6 @@
     },
     {
       "at": "2026-12-08T01:31:57.088Z",
-      "text": "早上的小事，先留在本机日记里。"
-    },
-    {
-      "at": "2026-12-08T00:01:44.041Z",
       "text": "早上的小事，先留在本机日记里。"
     }
   ],
@@ -252,6 +252,11 @@
   ],
   "tasks": [
     {
+      "title": "nano-free 免费模型定时更新",
+      "status": "waiting",
+      "updatedAt": "2026-12-10T02:00:41.182Z"
+    },
+    {
       "title": "退休人生像素游戏化",
       "status": "completed",
       "updatedAt": "2026-12-09T14:07:40.116Z"
@@ -275,11 +280,6 @@
       "title": "基金持仓日报推送（skill: fund-daily）",
       "status": "waiting",
       "updatedAt": "2026-12-09T05:31:16.713Z"
-    },
-    {
-      "title": "nano-free 免费模型定时更新",
-      "status": "waiting",
-      "updatedAt": "2026-12-09T02:00:46.706Z"
     },
     {
       "title": "实现工作流交付证据门与夜间审计",
