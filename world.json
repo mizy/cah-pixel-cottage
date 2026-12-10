@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T14:10:05.791Z",
+  "generatedAt": "2026-12-10T00:10:05.925Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -8,11 +8,11 @@
     "currentLocation": "小屋附近",
     "currentScene": "窗台的灯亮着，小屋安安静静地陪着她。",
     "mood": "安安静静",
-    "energy": "medium",
+    "energy": "high",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "晚间",
-    "presence": "home",
+    "timeOfDay": "上午",
+    "presence": "away",
     "lampOn": false,
     "moodTone": "soft",
     "plans": [
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-10T00:01:42.508Z",
+      "text": "早上的小事，先留在本机日记里。"
+    },
     {
       "at": "2026-12-09T13:36:02.295Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -100,24 +104,9 @@
     {
       "at": "2026-12-08T00:01:44.041Z",
       "text": "早上的小事，先留在本机日记里。"
-    },
-    {
-      "at": "2026-12-07T14:54:09.197Z",
-      "text": "傍晚的小事，收进本机日记里。"
     }
   ],
   "travel": [
-    {
-      "title": "良渚古城遗址公园冬日暖阳 + 晓书馆",
-      "destination": "良渚古城遗址公园",
-      "status": "planned",
-      "scheduledDate": "2026-12-10",
-      "highlights": [
-        "冬日暖阳下的古城草坡",
-        "晓书馆靠窗坐一会儿",
-        "园区里慢慢走一圈"
-      ]
-    },
     {
       "title": "球馆试新胶皮（周三午后场）",
       "destination": "附近羽毛球馆",
@@ -169,6 +158,17 @@
       "highlights": [
         "看看有没有能刻字的小木牌",
         "顺便再喝一碗热酒酿"
+      ]
+    },
+    {
+      "title": "良渚古城遗址公园冬日暖阳 + 晓书馆",
+      "destination": "良渚古城遗址公园",
+      "status": "in_progress",
+      "scheduledDate": "2026-12-10",
+      "highlights": [
+        "薄雾里的草坡和冬日光",
+        "莫角山台地走一圈",
+        "晓书馆的大书架"
       ]
     },
     {
