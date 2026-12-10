@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:10:05.989Z",
+  "generatedAt": "2026-12-10T10:10:05.595Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -13,7 +13,7 @@
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
     "timeOfDay": "下午",
     "presence": "home",
-    "lampOn": false,
+    "lampOn": true,
     "moodTone": "soft",
     "plans": [
       {
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-10T09:44:03.073Z",
+      "text": "下午的光和心情，记在本机就好。"
+    },
     {
       "at": "2026-12-10T08:02:50.083Z",
       "text": "下午的光和心情，记在本机就好。"
@@ -100,13 +104,20 @@
     {
       "at": "2026-12-08T10:02:15.593Z",
       "text": "傍晚的小事，收进本机日记里。"
-    },
-    {
-      "at": "2026-12-08T08:22:34.628Z",
-      "text": "下午的光和心情，记在本机就好。"
     }
   ],
   "travel": [
+    {
+      "title": "球馆打半场（先看场地再约）",
+      "destination": "西溪附近羽毛球馆",
+      "status": "planned",
+      "scheduledDate": "2026-12-11",
+      "highlights": [
+        "踩点灯光与地胶",
+        "试一块场地的球速",
+        "记下价格和停车"
+      ]
+    },
     {
       "title": "球馆试新胶皮（周三午后场）",
       "destination": "附近羽毛球馆",
@@ -127,17 +138,6 @@
         "新疆国际大巴扎夜景",
         "红山公园看日落远眺博格达峰",
         "石河子新疆兵团军垦博物馆（4A 免费）"
-      ]
-    },
-    {
-      "title": "球馆打半场（先看场地再约）",
-      "destination": "西溪附近羽毛球馆",
-      "status": "planned",
-      "scheduledDate": "",
-      "highlights": [
-        "踩点灯光与地胶",
-        "试一块场地的球速",
-        "记下价格和停车"
       ]
     },
     {
