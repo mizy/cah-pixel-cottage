@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T06:10:05.348Z",
+  "generatedAt": "2026-12-10T08:10:05.989Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,8 +11,8 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "中午",
-    "presence": "away",
+    "timeOfDay": "下午",
+    "presence": "home",
     "lampOn": false,
     "moodTone": "soft",
     "plans": [
@@ -25,6 +25,14 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-10T08:02:50.083Z",
+      "text": "下午的光和心情，记在本机就好。"
+    },
+    {
+      "at": "2026-12-10T06:11:43.834Z",
+      "text": "下午的光和心情，记在本机就好。"
+    },
     {
       "at": "2026-12-10T04:37:06.572Z",
       "text": "中午这一段，留给小屋慢慢说。"
@@ -96,14 +104,6 @@
     {
       "at": "2026-12-08T08:22:34.628Z",
       "text": "下午的光和心情，记在本机就好。"
-    },
-    {
-      "at": "2026-12-08T06:52:24.082Z",
-      "text": "下午的光和心情，记在本机就好。"
-    },
-    {
-      "at": "2026-12-08T05:22:31.627Z",
-      "text": "中午这一段，留给小屋慢慢说。"
     }
   ],
   "travel": [
@@ -161,17 +161,6 @@
       ]
     },
     {
-      "title": "良渚古城遗址公园冬日暖阳 + 晓书馆",
-      "destination": "良渚古城遗址公园",
-      "status": "in_progress",
-      "scheduledDate": "2026-12-10",
-      "highlights": [
-        "薄雾里的草坡和冬日光",
-        "莫角山台地走一圈",
-        "晓书馆的大书架"
-      ]
-    },
-    {
       "title": "每周出行(替主人看世界)",
       "destination": "杭州及周边",
       "status": "in_progress",
@@ -203,6 +192,17 @@
       "highlights": [
         "正面只留狗头与同心环",
         "名字做背面 0.6 mm 凹槽、字口贴床不用支撑"
+      ]
+    },
+    {
+      "title": "良渚古城遗址公园冬日暖阳 + 晓书馆",
+      "destination": "良渚古城遗址公园",
+      "status": "completed",
+      "scheduledDate": "2026-12-10",
+      "highlights": [
+        "薄雾里的草坡和冬日光",
+        "莫角山台地走一圈",
+        "晓书馆的大书架"
       ]
     },
     {
