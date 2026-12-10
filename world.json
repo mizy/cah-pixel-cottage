@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T04:10:05.704Z",
+  "generatedAt": "2026-12-10T06:10:05.348Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "上午",
+    "timeOfDay": "中午",
     "presence": "away",
     "lampOn": false,
     "moodTone": "soft",
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-10T04:37:06.572Z",
+      "text": "中午这一段，留给小屋慢慢说。"
+    },
     {
       "at": "2026-12-10T02:57:27.543Z",
       "text": "早上的小事，先留在本机日记里。"
@@ -99,10 +103,6 @@
     },
     {
       "at": "2026-12-08T05:22:31.627Z",
-      "text": "中午这一段，留给小屋慢慢说。"
-    },
-    {
-      "at": "2026-12-08T03:22:26.245Z",
       "text": "中午这一段，留给小屋慢慢说。"
     }
   ],
@@ -252,6 +252,11 @@
   ],
   "tasks": [
     {
+      "title": "基金持仓日报推送（skill: fund-daily）",
+      "status": "waiting",
+      "updatedAt": "2026-12-10T05:32:08.812Z"
+    },
+    {
       "title": "nano-free 免费模型定时更新",
       "status": "waiting",
       "updatedAt": "2026-12-10T02:00:41.182Z"
@@ -275,11 +280,6 @@
       "title": "退休人生模拟器 PWA MVP 开发",
       "status": "completed",
       "updatedAt": "2026-12-09T06:25:07.792Z"
-    },
-    {
-      "title": "基金持仓日报推送（skill: fund-daily）",
-      "status": "waiting",
-      "updatedAt": "2026-12-09T05:31:16.713Z"
     },
     {
       "title": "实现工作流交付证据门与夜间审计",
