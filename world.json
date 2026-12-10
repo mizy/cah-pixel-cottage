@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T10:10:05.595Z",
+  "generatedAt": "2026-12-10T12:10:05.352Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "下午",
+    "timeOfDay": "傍晚",
     "presence": "home",
     "lampOn": true,
     "moodTone": "soft",
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-10T11:33:20.288Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-10T09:44:03.073Z",
       "text": "下午的光和心情，记在本机就好。"
@@ -100,10 +104,6 @@
     {
       "at": "2026-12-08T10:59:01.178Z",
       "text": "傍晚的小事，收进本机日记里。"
-    },
-    {
-      "at": "2026-12-08T10:02:15.593Z",
-      "text": "傍晚的小事，收进本机日记里。"
     }
   ],
   "travel": [
@@ -113,9 +113,7 @@
       "status": "planned",
       "scheduledDate": "2026-12-11",
       "highlights": [
-        "踩点灯光与地胶",
-        "试一块场地的球速",
-        "记下价格和停车"
+        "周五傍晚有散客空场，先去看灯光、地胶和价格"
       ]
     },
     {
