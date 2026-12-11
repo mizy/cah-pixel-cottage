@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T14:10:06.109Z",
+  "generatedAt": "2026-12-11T00:10:05.805Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "晚间",
+    "timeOfDay": "上午",
     "presence": "home",
     "lampOn": true,
     "moodTone": "soft",
@@ -25,6 +25,14 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-11T00:01:29.611Z",
+      "text": "早上的小事，先留在本机日记里。"
+    },
+    {
+      "at": "2026-12-10T14:35:06.156Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-10T13:33:52.091Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -96,14 +104,6 @@
     {
       "at": "2026-12-09T00:01:37.844Z",
       "text": "早上的小事，先留在本机日记里。"
-    },
-    {
-      "at": "2026-12-08T14:09:35.964Z",
-      "text": "傍晚的小事，收进本机日记里。"
-    },
-    {
-      "at": "2026-12-08T12:29:01.547Z",
-      "text": "傍晚的小事，收进本机日记里。"
     }
   ],
   "travel": [
@@ -250,6 +250,11 @@
   ],
   "tasks": [
     {
+      "title": "自驱系统主循环",
+      "status": "waiting",
+      "updatedAt": "2026-12-10T16:21:11.594Z"
+    },
+    {
       "title": "基金持仓日报推送（skill: fund-daily）",
       "status": "waiting",
       "updatedAt": "2026-12-10T05:32:08.812Z"
@@ -288,11 +293,6 @@
       "title": "自驱系统主循环",
       "status": "stopped",
       "updatedAt": "2026-12-09T00:35:39.739Z"
-    },
-    {
-      "title": "自驱系统主循环",
-      "status": "waiting",
-      "updatedAt": "2026-12-08T20:31:30.330Z"
     },
     {
       "title": "Character 资产包生成管线与 QC",
