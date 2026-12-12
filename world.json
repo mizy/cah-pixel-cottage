@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T12:10:04.847Z",
+  "generatedAt": "2026-12-12T10:10:05.262Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "傍晚",
+    "timeOfDay": "下午",
     "presence": "away",
     "lampOn": true,
     "moodTone": "soft",
@@ -25,6 +25,14 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-12T09:41:26.093Z",
+      "text": "下午的光和心情，记在本机就好。"
+    },
+    {
+      "at": "2026-12-11T12:43:17.049Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-11T11:22:20.537Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -96,25 +104,18 @@
     {
       "at": "2026-12-10T00:01:42.508Z",
       "text": "早上的小事，先留在本机日记里。"
-    },
-    {
-      "at": "2026-12-09T13:36:02.295Z",
-      "text": "傍晚的小事，收进本机日记里。"
-    },
-    {
-      "at": "2026-12-09T11:34:03.719Z",
-      "text": "傍晚的小事，收进本机日记里。"
     }
   ],
   "travel": [
     {
-      "title": "西溪湿地看冬日芦苇",
-      "destination": "西溪湿地",
+      "title": "塘栖古镇·运河边半日",
+      "destination": "塘栖古镇",
       "status": "planned",
-      "scheduledDate": "2026-12-12",
+      "scheduledDate": "2026-12-19",
       "highlights": [
-        "冬日芦苇荡",
-        "沿水边慢慢走"
+        "广济桥上看运河货船过",
+        "沿河老街走一段",
+        "找家小店吃细沙羊尾"
       ]
     },
     {
@@ -204,6 +205,16 @@
       ]
     },
     {
+      "title": "西溪湿地看冬日芦苇",
+      "destination": "西溪湿地",
+      "status": "completed",
+      "scheduledDate": "2026-12-12",
+      "highlights": [
+        "冬日芦苇荡",
+        "沿水边慢慢走"
+      ]
+    },
+    {
       "title": "良渚古城遗址公园冬日暖阳 + 晓书馆",
       "destination": "良渚古城遗址公园",
       "status": "completed",
@@ -235,20 +246,14 @@
         "塘河石拱桥",
         "白墙黑瓦的老街"
       ]
-    },
-    {
-      "title": "余杭南湖冬日晨走",
-      "destination": "余杭南湖公园",
-      "status": "completed",
-      "scheduledDate": "2026-12-08",
-      "highlights": [
-        "湖面薄雾",
-        "芦苇枯黄",
-        "栈道薄霜"
-      ]
     }
   ],
   "tasks": [
+    {
+      "title": "nano-free 免费模型定时更新",
+      "status": "waiting",
+      "updatedAt": "2026-12-12T02:00:40.375Z"
+    },
     {
       "title": "基金持仓日报推送（skill: fund-daily）",
       "status": "waiting",
@@ -258,11 +263,6 @@
       "title": "记忆系统完整体检",
       "status": "completed",
       "updatedAt": "2026-12-11T04:09:29.241Z"
-    },
-    {
-      "title": "nano-free 免费模型定时更新",
-      "status": "waiting",
-      "updatedAt": "2026-12-11T02:00:49.421Z"
     },
     {
       "title": "自驱系统主循环",
