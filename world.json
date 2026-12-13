@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T10:10:05.787Z",
+  "generatedAt": "2026-12-13T12:10:05.431Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,7 +11,7 @@
     "energy": "low",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "下午",
+    "timeOfDay": "傍晚",
     "presence": "home",
     "lampOn": true,
     "moodTone": "soft",
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-13T11:03:00.735Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-13T09:47:46.648Z",
       "text": "下午的光和心情，记在本机就好。"
@@ -100,10 +104,6 @@
     {
       "at": "2026-12-11T03:32:19.992Z",
       "text": "中午这一段，留给小屋慢慢说。"
-    },
-    {
-      "at": "2026-12-11T01:52:31.389Z",
-      "text": "早上的小事，先留在本机日记里。"
     }
   ],
   "travel": [
