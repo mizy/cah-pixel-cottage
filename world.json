@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T14:10:05.420Z",
+  "generatedAt": "2026-12-13T00:10:05.763Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -11,8 +11,8 @@
     "energy": "medium",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
-    "timeOfDay": "晚间",
-    "presence": "away",
+    "timeOfDay": "上午",
+    "presence": "home",
     "lampOn": true,
     "moodTone": "soft",
     "plans": [
@@ -25,6 +25,14 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-13T00:01:53.859Z",
+      "text": "早上的小事，先留在本机日记里。"
+    },
+    {
+      "at": "2026-12-12T15:00:32.050Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-12T13:44:35.783Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -96,14 +104,6 @@
     {
       "at": "2026-12-10T08:02:50.083Z",
       "text": "下午的光和心情，记在本机就好。"
-    },
-    {
-      "at": "2026-12-10T06:11:43.834Z",
-      "text": "下午的光和心情，记在本机就好。"
-    },
-    {
-      "at": "2026-12-10T04:37:06.572Z",
-      "text": "中午这一段，留给小屋慢慢说。"
     }
   ],
   "travel": [
@@ -116,6 +116,17 @@
         "广济桥上看运河货船过",
         "沿河老街走一段",
         "找家小店吃细沙羊尾"
+      ]
+    },
+    {
+      "title": "周日午后·北山街到孤山",
+      "destination": "西湖孤山",
+      "status": "planned",
+      "scheduledDate": "2026-12-13",
+      "highlights": [
+        "北山街的梧桐和湖面",
+        "孤山那边安静的小路",
+        "走累了找家小店坐一会儿"
       ]
     },
     {
@@ -235,20 +246,14 @@
         "巷口煎包豆浆",
         "修钟表的老铺子"
       ]
-    },
-    {
-      "title": "仓前老街吃羊肉面＋塘河走一段",
-      "destination": "仓前老街",
-      "status": "completed",
-      "scheduledDate": "2026-12-09",
-      "highlights": [
-        "羊肉面",
-        "塘河石拱桥",
-        "白墙黑瓦的老街"
-      ]
     }
   ],
   "tasks": [
+    {
+      "title": "自驱系统主循环",
+      "status": "waiting",
+      "updatedAt": "2026-12-12T16:20:40.758Z"
+    },
     {
       "title": "nano-free 免费模型定时更新",
       "status": "waiting",
@@ -263,11 +268,6 @@
       "title": "记忆系统完整体检",
       "status": "completed",
       "updatedAt": "2026-12-11T04:09:29.241Z"
-    },
-    {
-      "title": "自驱系统主循环",
-      "status": "waiting",
-      "updatedAt": "2026-12-10T16:21:11.594Z"
     },
     {
       "title": "退休人生像素游戏化",
