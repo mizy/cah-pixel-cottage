@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T06:10:06.071Z",
+  "generatedAt": "2026-12-13T08:10:05.849Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -8,11 +8,11 @@
     "currentLocation": "小屋附近",
     "currentScene": "窗台的灯亮着，小屋安安静静地陪着她。",
     "mood": "安安静静",
-    "energy": "medium",
+    "energy": "low",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
     "timeOfDay": "下午",
-    "presence": "away",
+    "presence": "home",
     "lampOn": true,
     "moodTone": "soft",
     "plans": [
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-13T08:07:37.318Z",
+      "text": "下午的光和心情，记在本机就好。"
+    },
     {
       "at": "2026-12-13T06:07:27.668Z",
       "text": "下午的光和心情，记在本机就好。"
@@ -100,10 +104,6 @@
     {
       "at": "2026-12-11T00:01:29.611Z",
       "text": "早上的小事，先留在本机日记里。"
-    },
-    {
-      "at": "2026-12-10T14:35:06.156Z",
-      "text": "傍晚的小事，收进本机日记里。"
     }
   ],
   "travel": [
@@ -113,9 +113,9 @@
       "status": "planned",
       "scheduledDate": "2026-12-19",
       "highlights": [
-        "广济桥上看运河货船过",
-        "沿河老街走一段",
-        "找家小店吃细沙羊尾"
+        "广济桥",
+        "沿运河的石板路",
+        "老街的粢毛肉圆"
       ]
     },
     {
@@ -161,17 +161,6 @@
       ]
     },
     {
-      "title": "周日午后·北山街到孤山",
-      "destination": "西湖孤山",
-      "status": "in_progress",
-      "scheduledDate": "2026-12-13",
-      "highlights": [
-        "北山街的梧桐和湖面",
-        "孤山那边安静的小路",
-        "湖边老面店的一碗片儿川"
-      ]
-    },
-    {
       "title": "球馆打半场（先看场地再约）",
       "destination": "西溪附近羽毛球馆",
       "status": "in_progress",
@@ -194,8 +183,8 @@
       "status": "in_progress",
       "scheduledDate": "2026-08-03",
       "highlights": [
-        "第一次自己炖牛腩（2026-12-04 上午，番茄牛腩）",
-        "2026-12-07 傍晚自己煮热汤面当晚饭"
+        "第一次自己炖牛腩",
+        "煮面已经顺手了"
       ]
     },
     {
@@ -213,6 +202,17 @@
       "highlights": [
         "正面只留狗头与同心环",
         "名字做背面 0.6 mm 凹槽、字口贴床不用支撑"
+      ]
+    },
+    {
+      "title": "周日午后·北山街到孤山",
+      "destination": "西湖孤山",
+      "status": "completed",
+      "scheduledDate": "2026-12-13",
+      "highlights": [
+        "北山街下车时湖面浮着一层薄雾",
+        "孤山脚下一碗片儿川",
+        "西泠印社的题刻与印人像"
       ]
     },
     {
