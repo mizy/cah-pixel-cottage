@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T12:10:06.008Z",
+  "generatedAt": "2026-12-14T14:10:05.788Z",
   "source": "local-cah-data",
   "fallback": false,
   "fallbackSections": [],
@@ -8,7 +8,7 @@
     "currentLocation": "小屋附近",
     "currentScene": "窗台的灯亮着，小屋安安静静地陪着她。",
     "mood": "安安静静",
-    "energy": "medium",
+    "energy": "low",
     "outfit": "家常的棉布衣裳",
     "outfitV2": "家常的棉布衣裳，披一件薄开衫",
     "timeOfDay": "晚间",
@@ -25,6 +25,10 @@
     ]
   },
   "diary": [
+    {
+      "at": "2026-12-14T13:33:39.110Z",
+      "text": "傍晚的小事，收进本机日记里。"
+    },
     {
       "at": "2026-12-14T12:04:14.065Z",
       "text": "傍晚的小事，收进本机日记里。"
@@ -99,10 +103,6 @@
     },
     {
       "at": "2026-12-12T15:00:32.050Z",
-      "text": "傍晚的小事，收进本机日记里。"
-    },
-    {
-      "at": "2026-12-12T13:44:35.783Z",
       "text": "傍晚的小事，收进本机日记里。"
     }
   ],
